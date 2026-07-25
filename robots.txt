@@ -1,0 +1,3 @@
+user-agent: *
+Allow: /
+Sitemap:https://childrenevangelismministry.org.uk/sitemap.xml
